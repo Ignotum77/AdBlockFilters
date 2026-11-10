@@ -1,6 +1,6 @@
 [uBlock Origin]
 ! Title: Dynamic rules for uBlock Origin's medium mode.
-! Last updated: 19-10-2026
+! Last updated: 10-11-2026
 !
 no-csp-reports: * true
 * * 3p-frame block
@@ -106,6 +106,7 @@ www.jessedekoningautos.nl pub.blokweggroep.nl * noop
 * cdn.bootcss.com * noop
 * bootstrapcdn.com * noop
 dash.cloudflare.com js.braintreegateway.com * noop
+account.proton.me js.braintreegateway.com * noop
 www.bbc.com admin.brightcove.com * noop
 www.buienradar.be cdn.buienradar.nl * noop
 * captcha-delivery.com * noop
@@ -117,7 +118,9 @@ www.romundevof.nl site-assets.cdnmns.com * noop
 www.freepik.com static.cdnpk.net * noop
 www.speedtest.net b.cdnst.net * noop
 www.speedtest.net r.cdnst.net * noop
+www.muziekweb.nl media.cdr.nl * noop
 www.crucial.com cdn.channelsight.com * noop
+account.proton.me js.chargebee.com * noop
 www.bruzz.be player.clevercast.com * noop
 focus-wtv.be player.clevercast.com * noop
 * ajax.cloudflare.com * noop
@@ -236,6 +239,7 @@ www.youtube.com www3.l.google.com * noop
 * youtube-ui.l.google.com * noop
 * maps.google.com * noop
 * maps-api-ssl.google.com * noop
+music.youtube.com www.google.com * noop
 studio.youtube.com www.google.com * noop
 www.youtube.com www.google.com * noop
 * https://www.google.com/recaptcha/ script noop
@@ -407,6 +411,7 @@ chatgpt.com cdn.platform.openai.com * noop
 www.viafora.nl static.ouders.nl * noop
 www.magicearth.com cdn.paddle.com * noop
 * pagecdn.io * noop
+www.sela.nl static.parastorage.com * noop
 * payments-amazon.com * noop
 * c.paypal.com * noop
 * checkout.paypal.com * noop
@@ -475,6 +480,7 @@ www.farmaline.be cdn.sa-tech.de * noop
 nos.nl cdn.scaliainfra.nl * noop
 accounts.spotify.com accounts.scdn.co * noop
 www.spotify.com www-growth.scdn.co * noop
+www.google.com scf.usercontent.goog * noop
 forum.scholieren.com media.scholieren.net * noop
 www.scholieren.com media.scholieren.net * noop
 sci-net.ru sci-net.xyz * noop
@@ -485,6 +491,7 @@ softonic.com assets.sftcdn.net * noop
 softonic.nl assets.sftcdn.net * noop
 * developer.n.shifen.com * noop
 www.depaarsekeizerin.nl cdn.shopify.com * noop
+www.platenzaak.nl cdn.shopify.com * noop
 microsoft365.com sigmacdn.net * noop
 office.com wpc.sigmacdn.net * noop
 outlook.live.com sni1gl.wpc.sigmacdn.net * noop
@@ -527,6 +534,9 @@ www.tripadvisor.be static.tacdn.com * noop
 www.tripadvisor.nl static.tacdn.com * noop
 asnlookup.com cdn.tailwindcss.com * noop
 loes.ai cdn.tailwindcss.com * noop
+marked.js.org cdn.tailwindcss.com * noop
+usebottles.com cdn.tailwindcss.com * noop
+wmotte.github.io cdn.tailwindcss.com * noop
 library.etf.edu teamup.com * noop
 www.linuxtoday.com ivtp.technologyadvice.com * noop
 www.temu.com static.temucdn.com * noop
@@ -534,6 +544,7 @@ libkey.io libkey-app.thirdiron.com * noop
 * https://www.tiktok.com/embed.js script noop
 * https://www.tiktok.com/embed/ sub_frame noop
 www.tiktok.com tiktokcdn-eu.com * noop
+www.telegraaf.nl embed.timepath.co * noop
 www.eset.com tm-azurefd.net * noop
 www.gaslicht.com tm-azurefd.net * noop
 github.dev tm-azurefd.net * noop
