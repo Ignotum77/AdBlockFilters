@@ -532,11 +532,7 @@ mannenzaken.nl streamable.com * noop
 * t-msedge.net * noop
 www.tripadvisor.be static.tacdn.com * noop
 www.tripadvisor.nl static.tacdn.com * noop
-asnlookup.com cdn.tailwindcss.com * noop
-loes.ai cdn.tailwindcss.com * noop
-marked.js.org cdn.tailwindcss.com * noop
-usebottles.com cdn.tailwindcss.com * noop
-wmotte.github.io cdn.tailwindcss.com * noop
+* cdn.tailwindcss.com * noop
 library.etf.edu teamup.com * noop
 www.linuxtoday.com ivtp.technologyadvice.com * noop
 www.temu.com static.temucdn.com * noop
