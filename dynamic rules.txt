@@ -1,6 +1,6 @@
 [uBlock Origin]
 ! Title: Dynamic rules for uBlock Origin's medium mode.
-! Last updated: 10-11-2026
+! Last updated: 14-11-2026
 !
 no-csp-reports: * true
 * * 3p-frame block
@@ -82,6 +82,7 @@ www.skype.com azureloginprodwe.cloudapp.net * noop
 onedrive.live.com b-msedge.net * noop
 office.com b-msedge.net * noop
 sharepoint.com b-msedge.net * noop
+www.backmarket.nl front-office.statics.backmarket.com * noop
 * libs.baidu.com * noop
 * lib.baomitu.com * noop
 www.bbc.com bbc.co.uk * noop
@@ -148,6 +149,7 @@ www.vkmag.com https://dailybuzz.nl/buzz/embed/ sub_frame noop
 bvdp.pages.dev dailyverses.net * noop
 qmusic.nl fallback.dario.app * noop
 * cdn.datatables.net * noop
+www.dell.com dellcdn.com * noop
 developers.google.com developers-dot-devsite-v2-prod.appspot.com * noop
 linkedin.com dfp-greenid-prod-multi.trafficmanager.net * noop
 * discourse-cdn.com * noop
@@ -171,6 +173,7 @@ www.dropbox.com dropbox-dns.com * noop
 www.dropbox.com dropboxcaptcha.com * noop
 www.dropbox.com dropboxstatic.com * noop
 www.dropbox.com dropboxusercontent.com * noop
+www.ebay.de ebaystatic.com * noop
 ebsco.com ebsco-assets.com * noop
 * ecdns.net * noop
 * edgecastcdn.net * noop
@@ -278,6 +281,7 @@ www.etf.edu e.issuu.com * noop
 login.anwb.nl janraincapture.com * noop
 bloemenboerderijboer.jimdofree.com assets.jimstatic.com * noop
 * apps.bdimg.jomodns.com * noop
+www.joybuy.nl joy-sourcing.com * noop
 * code.jquery.com * noop
 * jsdelivr.map.fastly.net * noop
 * cdn.jsdelivr.net * noop
