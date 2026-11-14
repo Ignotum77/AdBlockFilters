@@ -153,9 +153,6 @@ www.dell.com dellcdn.com * noop
 developers.google.com developers-dot-devsite-v2-prod.appspot.com * noop
 linkedin.com dfp-greenid-prod-multi.trafficmanager.net * noop
 * discourse-cdn.com * noop
-* disqus.com * noop
-* disqus.map.fastlylb.net * noop
-* c.disquscdn.com * noop
 * g.doubleclick.net * noop
 allestoringen.nl downdetector.com * noop
 * dpgmedia.cloud * noop
