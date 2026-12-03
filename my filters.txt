@@ -3,7 +3,7 @@
 ! Description: Ignotum's Personal Filter list (My filters)
 ! Homepage: https://github.com/Ignotum77/AdBlockFilters/
 ! Expires: 7 days
-! Last updated: 26-09-2026
+! Last updated: 03-12-2026
 !
 !PRIVACY
 !--Anti Facebook
@@ -372,9 +372,3 @@ gebruikershandleiding.com#@#.share:not(html, body, .entry)
 ||widgets.bufferapp.com^$3p
 ||widgets.getpocket.com^$3p
 ||widgets.pinterest.com^$3p
-
-! Set cookies or click element for other preferences
-! https://github.com/gorhill/uBlock/wiki/Resources-Library
-mijn.ing.nl##+js(trusted-set-cookie, lang, nl-NL)
-my.nextdns.io##+js(trusted-set-local-storage-item, theme, dark)
-ocr365.com##+js(trusted-set-cookie, trp_language, nl_NL)
