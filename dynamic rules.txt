@@ -1,6 +1,6 @@
 [uBlock Origin]
 ! Title: Dynamic rules for uBlock Origin's medium mode.
-! Last updated: 14-11-2026
+! Last updated: 03-12-2026
 !
 no-csp-reports: * true
 * * 3p-frame block
@@ -122,6 +122,7 @@ www.speedtest.net r.cdnst.net * noop
 www.muziekweb.nl media.cdr.nl * noop
 www.crucial.com cdn.channelsight.com * noop
 account.proton.me js.chargebee.com * noop
+www.bijbelgenootschap.nl cleantalk.org * noop
 www.bruzz.be player.clevercast.com * noop
 focus-wtv.be player.clevercast.com * noop
 * ajax.cloudflare.com * noop
@@ -181,6 +182,7 @@ www.eset.com esetstatic.com * noop
 * connect.facebook.net * noop
 www.logos.com auth.faithlife.com * noop
 www.logos.com faithlifecdn.com * noop
+www.family7.nl family7.tv * noop
 * fastly.net * noop
 * fb-t-msedge.net * noop
 * fbcdn.net * noop
@@ -258,6 +260,7 @@ y8.com www.h5games4u.com * noop
 www.sat24.com code.highcharts.com * noop
 www.weerslag.be code.highcharts.com * noop
 www.weerslag.nl code.highcharts.com * noop
+www.howtogeek.com howtogeekimages.com * noop
 * html-load.com * noop
 * fb.html-load.com * noop
 * cds.s5x3j6q5.hwcdn.net * noop
@@ -444,6 +447,7 @@ radio.nl socket.qmusic.nl * noop
 * mat1.gtimg.com.tegsea.tc.qq.com * noop
 * varnish.qualifio.com * noop
 quora.com quoracdn.net * noop
+www.werkenbijdji.nl cdn.radancy.eu * noop
 www.bruzz.be https://player.cdn01.rambla.be script noop
 www.bruzz.be https://player.cdn01.rambla.be sub_frame noop
 www.bruzz.be pool.cdn01.rambla.be * noop
@@ -495,6 +499,7 @@ outlook.live.com sni1gl.wpc.sigmacdn.net * noop
 www.skype.com skypeassets.com * noop
 www.skyscanner.nl skyscannerplatform.net * noop
 www.skyscanner.nl skyscnr.com * noop
+nl.surveymonkey.com prod.smassets.net * noop
 soundcloud.com sndcdn.com * noop
 www.proquest.com cdn.socket.io * noop
 qmusic.nl sound-value.pages.dev * noop
@@ -570,6 +575,8 @@ www.vesselfinder.com static.vesselfinder.net * noop
 github.com viewscreen.githubusercontent.com * noop
 * player.vimeo.com * noop
 * vimeocdn.com * noop
+vinted.be marketplace-web-assets.vinted.com * noop
+vinted.nl marketplace-web-assets.vinted.com * noop
 sporza.be player.vrt.be * noop
 github.dev vscode-cdn.net * noop
 github.dev vscode-unpkg.net * noop
