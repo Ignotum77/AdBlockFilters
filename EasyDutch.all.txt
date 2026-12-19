@@ -1,7 +1,7 @@
 ! Title: EasyDutch
-! Last updated: Sat, 12 Dec 2026 08:37:17 +0000
+! Last updated: Fri, 18 Dec 2026 07:08:48 +0000
 ! Expires: 7 days (update frequency)
-! Diff-Path: patches/2026.12.12.517.patch#easydutch
+! Diff-Path: patches/2026.12.18.428.patch#easydutch
 ! Diff-Expires: 6 hours
 ! Description: |
     Dutch supplement for the Easylist filters to use with uBlock Origin
@@ -467,6 +467,7 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ||wereldstopcontacten.nl/wp-content/uploads/*/image-aff-*.jpg$image
 ||xingo.nl/bannermanagement/
 ! *** EasyDutch:EasyDutch/Block_Whitelist.txt ***
+@@||storage.pubble.nl/*/adnetwork/*_full.jpg$image,domain=aaltenvooruit.nl|de-band.nl|achterhoeknieuwswinterswijk.nl|doetinchemsvizier.nl|geldersepost.nl|montferlandjournaal.nl|contactnoord.nl|contactmidden.nl|contactzuid.nl|achterhoeknieuwsborculoruurlo.nl|achterhoeknieuwseibergenneede.nl|contactzutphen.nl|berkelbode.nl|elna.nl|groenlosegids.nl
 @@||antilliaansdagblad.com^$ghide
 @@||ad.cw^$ghide
 @@||cijfers.spikker.nl/js/plausible.js$script,domain=visserijnieuws.nl
@@ -489,6 +490,11 @@ nos.nl##+js(json-prune-fetch-response, adUrl, , propsToMatch, .azurewebsites.net
 ##.sixpack__advertisement-tile
 ##.adv-tekst
 ! *** EasyDutch:EasyDutch/Hide_Specific.txt ***
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.item-container-ad-top
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad-box:upward(1)
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##div.banner_online:upward(.widget_text)
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl###ads
+112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##.wa112-ad
 broadcastmagazine.nl##.advertisement
 fotografie.nl##[aria-label^="Advertentie"]
 pen.nl##.pen-home-banners
@@ -992,8 +998,6 @@ dagelijkseverhalen.nl##.ads
 loten.nl###advbottom
 rkvvo.nl##.divFooterBanner
 rkvvo.nl##.divHeaderBanner
-112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl###ads
-112brabant.nl,112nederland.nl,112-ov.nl,gelrenieuws.nl,noordernieuws.nl##div.banner_online
 112amersfoort.nl,112amsterdam.nl,112apeldoorn.nl,112arnhem.nl,112assen.nl,112barneveld.nl,112bunschoten.nl,112doetinchem.nl,112drenthe.nl,112ede.nl,112eindhoven.nl,112emmen.nl,112flevoland.nl,112harderwijk.nl,112hilversum.nl,112inbeeld.nl,112lelystad.nl,112meppel.nl,112nijkerk.nl,112overijssel.nl,112ridderkerk.nl,112rotterdam.nl,112scherpenzeel.nl,112schiedam.nl,112vallei.nl,112vechtdal.nl,112veenendaal.nl,112wageningen.nl,112zeewolde.nl,112zwolle.nl###bottom > h4:has-text(Ads)
 waldnet.nl##.banner
 waldnet.nl##.adsbygoogle:upward(div[style])
