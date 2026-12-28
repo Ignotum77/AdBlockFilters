@@ -434,14 +434,8 @@ discuss.privacyguides.net forum-uploads.privacyguidesusercontent.com * noop
 * gdpr.privacymanager.io * noop
 * gdpr-wrapper.privacymanager.io * noop
 www.bijbelsberaadmv.nl bijbelsberaadmv.procurios.cloud * noop
-www.dknieuws.nl storage.pubble.cloud * noop
-www.internetbode.nl storage.pubble.cloud * noop
-www.nd.nl storage.pubble.cloud * noop
-www.rodi.nl storage.pubble.cloud * noop
-www.dknieuws.nl storage.pubble.nl * noop
-www.internetbode.nl storage.pubble.nl * noop
-www.nd.nl storage.pubble.nl * noop
-www.rodi.nl storage.pubble.nl * noop
+* storage.pubble.cloud * noop
+* storage.pubble.nl * noop
 * cdn.pxr.nl * noop
 * lib.baomitu.com.qh-cdn.com * noop
 * iduwdjf.qiniudns.com * noop
