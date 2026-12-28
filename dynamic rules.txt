@@ -494,9 +494,7 @@ www.alphens.nl alphens-nl.sera-apps.nl * noop
 softonic.com assets.sftcdn.net * noop
 softonic.nl assets.sftcdn.net * noop
 * developer.n.shifen.com * noop
-www.depaarsekeizerin.nl cdn.shopify.com * noop
-www.platenzaak.nl cdn.shopify.com * noop
-cwwk.com checkout.shopify.com * noop
+* shopify.com * noop
 microsoft365.com sigmacdn.net * noop
 office.com wpc.sigmacdn.net * noop
 outlook.live.com sni1gl.wpc.sigmacdn.net * noop
