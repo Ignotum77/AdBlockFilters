@@ -65,13 +65,7 @@ radiopros.be mediacp.audiostreamen.nl * noop
 www.autoscout24.be www.autoscout24.de * noop
 www.autoscout24.nl www.autoscout24.de * noop
 aws.amazon.com a0.awsstatic.com * noop
-www.shutterstock.com awswaf.com * noop
-whatsmyname.app captcha.awswaf.com * noop
-whatsmyname.app captcha-sdk.awswaf.com * noop
-brill.com ac0c8b7050ff.bac22831.eu-west-1.captcha.awswaf.com * noop
-nl.trustpilot.com a7d575be72e8.edge.sdk.awswaf.com * noop
-whatsmyname.app token.awswaf.com * noop
-brill.com ac0c8b7050ff.bac22831.eu-west-1.token.awswaf.com * noop
+* awswaf.com * noop
 * cloudapp.azure.com * noop
 portal.azure.com azure.net * noop
 microsoft.com azure.net * noop
